@@ -7,6 +7,9 @@ The Code works in two steps:
 Expected Output:
 1. Log file for all the links as part of Crawler.
 2. Log File for the Broken URL's.
-3. Log file as part of App log to check the HTTP status and response message for all the URL's 
+3. Log file as part of App log to check the HTTP status and response message for all the URL's.
+
+External Dependency:
+commons-validator-1.6 => Being used to validate the URL's.
 
 This is the first version of the product and will try to improvise it further.
