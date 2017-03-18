@@ -16,6 +16,6 @@ commons-validator-1.6 => Being used to validate the URL's.
 
 This is the first version of the product and will try to improvise it further.
 
-P.S. Thanks to the google and the resources being referred. :)
+P.S. Thanks to google and the resources being referred. :)
 
 
